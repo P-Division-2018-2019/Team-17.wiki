@@ -13,8 +13,8 @@
 8. In what shapes do you want the wire to be bent?
 9. What should be the cost of the machine?
 10. Do you want the machine to be portable?
-11.In how many days should the machine to be built?
-12.In what way do u want the user to give the data regarding the shapes.
+11. In how many days should the machine to be built?
+12. In what way do u want the user to give the data regarding the shapes?
 
 ## 1.1   List of Objectives
 1. Bar bending  machine  must  be  automated or semi automated
@@ -39,7 +39,7 @@
 
 ## Problem definition 
 (V 1.1)
-Design a safe mobile automated or semi-automated bar bending machine which is cost effective, can bend the bar or wire in multiple shapes and which is portable.
+Design a safe automated or semi-automated bar bending machine which is cost effective, can bend the bar or wire in multiple shapes and which is portable.
 
 
 ## 1.3	CONSTRAINTS:
@@ -47,23 +47,23 @@ Design a safe mobile automated or semi-automated bar bending machine which is co
 2. Length of the bar<5ft.
 3. Weight of the machine <= 20kg.
 4. Cost of the machine<Rs.5000.
-5. Time requirement to bend bars at once = up to 1 min 
+5. Time required to bend the bars at once = up to 1 min 
 6. Machine to be completed within 3 months.
 7. No of shapes in which it can be bent=2
-I. Square =10*10 cm, rectangle= 10*20 cm
-II. Rectangle 
+I. Square = 10x10 cm 
+II. Rectangle=10x20 cm 
 ## Revised problem definition
 (V 1.2)
-Design a safe mobile automated or semi-automated bar bending machine which is cost effective, can bend the bar or wire in multiple shapes and which is portable. The diameter of the bar or wire to bent should be of 1mm to 6mm. The weight of the machine should not be more than 20 Kg. The machine should be able to bend the bars in two different shapes (square and rectangle). The  machine to be designed within three  months and cost to be less than 4000 rupees.
+Design a safe  automated or semi-automated bar bending machine which is cost effective, can bend the bar or wire in multiple shapes and which is portable. The diameter of the bar or wire to bent should be of 1mm to 6mm. The weight of the machine should not be more than 20 Kg. The machine should be able to bend the bars in two different shapes (square and rectangle). The  machine to be designed within three  months and cost to be less than 4000 rupees.
 ## FUNCTIONS:
-1. Manually inserting the bars.
+1. Manually insertion of the bars.
 2. Straightening of the bar
-3. Manual Cutting of the bars in required length.
+3. Cutting of the bars in required length.
 4. Bending the bars in required shape.
 5. Dispensing of bent bars.
-6. Storage of bars after completion of bending of bars.
-
+6. Storage of bars after bending of bars.
+7. Notification after Bending of bars
 ## Revised problem definition 
 (V 1.3)
-Design a safe mobile automated or semi-automated bar bending machine which is cost effective, can bend the bar or wire in multiple shapes and which can be portable. The diameter of the bar or wire to bent should be up to 6mm. The weight of the machine should not be more than 20 Kg. The machine should be able to bend the bars in two different shapes (square and rectangle). The machine to be designed within three months and it should cost less than Rs.4000. The machine should take the wire and straighten the wire and bent it into the required shapes as per the instructions given by the user. After the completion of bending the bars it should dispense the wires and store the wires.
+Design a safe mobile automated or semi-automated bar bending machine which is cost effective, can bend the bar or wire in multiple shapes and which can be portable. The diameter of the bar or wire to bent should be up to 6mm. The weight of the machine should not be more than 20 Kg. The machine should be able to bend the bars in two different shapes (square and rectangle). The machine to be designed within three months and it should cost less than Rs.4000. The machine should take the wire and straighten the wire and bent it into the required shapes as per the instructions given by the user. After the completion of bending the bars it should dispense the wires and store the wires and notify the user.
 
