@@ -44,13 +44,13 @@ Design a safe mobile automated or semi-automated bar bending machine which is co
 
 ## 1.3	CONSTRAINTS:
 1. Diameter of the wire = 1mm-6mm.
-2. Length of the bar=5ft.
-3. Weight of the machine =< 20kg.
-4. Cost of the machine= Rs.4000.
+2. Length of the bar<5ft.
+3. Weight of the machine <= 20kg.
+4. Cost of the machine<Rs.5000.
 5. Time requirement to bend bars at once = up to 1 min 
 6. Machine to be completed within 3 months.
 7. No of shapes in which it can be bent=2
-I. Square 
+I. Square =10*10 cm, rectangle= 10*20 cm
 II. Rectangle 
 ## Revised problem definition
 (V 1.2)
