@@ -39,7 +39,7 @@
 
 ## Problem definition 
 (V 1.1)
-Design a safe automated or semi-automated bar bending machine which is cost effective, can bend the bar or wire in multiple shapes and which is portable.
+Design a safe bar bending machine which is operated manually or automated or semi-automated which is cost effective, which can bend the bar or wire in multiple shapes and which is portable.
 
 
 ## 1.3	CONSTRAINTS:
@@ -56,7 +56,7 @@ Design a safe automated or semi-automated bar bending machine which is cost effe
      II. Rectangle=(10x20) sqcm 
 ## Revised problem definition
 (V 1.2)
-Design a safe  automated or semi-automated bar bending machine which is cost effective, can bend the bar or wire in multiple shapes and which is portable. The diameter of the bar or wire to bent should be of 1mm to 6mm. The weight of the machine should not be more than 20 Kg. The machine should be able to bend the bars in two different shapes (square and rectangle). The  machine to be designed within three  months and cost to be less than 4000 rupees.
+Design a safe bar bending machine which is operated manually or automated or semi-automated which is cost effective, can bend the bar or wire in multiple shapes and which is portable. The diameter of the bar or wire to bent should be of the 1mm to 6mm.The length of the bar used is 5ft. The weight of the machine should not be more than 20 Kg. The machine should be able to bend the bars in two different shapes (square=(10x10) and rectangle=(10x10). The  machine to be designed within three  months and cost to be less than 4000 rupees.
 ## FUNCTIONS:
 1. Inserting of the bars.
 2. Bending the bars in required shape.
@@ -65,5 +65,5 @@ Design a safe  automated or semi-automated bar bending machine which is cost eff
 5. Notification after Bending of bars
 ## Revised problem definition 
 (V 1.3)
-Design a safe automated or semi-automated bar bending machine which is cost effective, can bend the bar or wire in multiple shapes within 5 minutes and which can be portable. The diameter of the bar or wire to bent should be up to 6mm. The weight of the machine should be less than 20 Kg. The machine should be able to bend the bars in two different shapes (square=10 cm x 10 cm and rectangle 10 cm x 20 cm dimensions). The machine to be designed within three months and it should cost less than Rs.5000. The machine should take the wire and bent it into the required shapes as per the instructions given by the user. After the completion of bending the bars it should dispense the wires and store the wires and notify the user.
+Design a safe bar bending machine which is operated manually or automated or semi-automated  which is cost effective, can bend the bar or wire in multiple shapes within 5 minutes and which can be portable. The diameter of the bar or wire to bent should be up to 6mm. The bar used to bend is of length of 5ft. The weight of the machine should be less than 20 Kg. The machine should be able to bend the bars in two different shapes (square=(10x10)cm and rectangle=(10x20)cm dimensions). The machine to be designed within three months and it should cost less than Rs.5000. The machine should take the wire and bent it into the required shapes as per the instructions given by the user. After the completion of bending the bars it should dispense the wires and store the wand notify the user.
 
