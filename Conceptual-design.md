@@ -34,4 +34,4 @@ Task 2.2
 4.
 ![](https://user-images.githubusercontent.com/46952615/57304793-9b891580-70fd-11e9-9956-70dfb84ec792.png)
   
-
+## weightage 
