@@ -23,11 +23,3 @@ Task 2.2
 
 ## Conceptual Designs
 1)
-     C:\Users\SATISH\Downloads
-
-
-
-
-
-
-
