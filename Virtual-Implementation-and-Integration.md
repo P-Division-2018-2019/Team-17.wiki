@@ -37,6 +37,8 @@ PLAT FORM|WOOD|IN ORDER TO PLACE THE COMPONENTS|1|
 
 
 
-**Fabricated system**
+# Fabricated system
 
 ![](https://user-images.githubusercontent.com/46956066/57306428-6fbb5f00-7100-11e9-920a-561049102d56.jpg)
+
+# Circuit Diagram for Whole System
