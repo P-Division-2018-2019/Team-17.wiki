@@ -13,6 +13,7 @@
 | PLAT FORM|WOOD|TO PLACE THE COMPONENTS||1|
 
 ## Circuit Diagram
+![](https://user-images.githubusercontent.com/46952615/57309230-523cc400-7105-11e9-8ebe-599a4027961d.png)
 
 
 
@@ -35,4 +36,4 @@ PLAT FORM|WOOD|IN ORDER TO PLACE THE COMPONENTS|1|
 
 **Fabricated system**
 
-![](![](https://user-images.githubusercontent.com/46956066/57306428-6fbb5f00-7100-11e9-920a-561049102d56.jpg)
+![](https://user-images.githubusercontent.com/46956066/57306428-6fbb5f00-7100-11e9-920a-561049102d56.jpg)
