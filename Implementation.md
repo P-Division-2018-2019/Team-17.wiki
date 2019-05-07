@@ -2,6 +2,9 @@
 ## 3d model
 ![](https://user-images.githubusercontent.com/46956066/57306145-f02d9000-70ff-11e9-8f59-f9cda7a5b5c4.jpg)
 
+**Fabricated system**
+
+![](https://user-images.githubusercontent.com/46956066/57306428-6fbb5f00-7100-11e9-920a-561049102d56.jpg)
 
 
 **Sub system 2**
