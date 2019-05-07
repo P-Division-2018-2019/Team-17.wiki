@@ -1,7 +1,7 @@
-**Sub system 1**
+# Sub system 1
+
 ## 3d model
 ![](https://user-images.githubusercontent.com/46956066/57306145-f02d9000-70ff-11e9-8f59-f9cda7a5b5c4.jpg)
-
 
 ## Bill of materials
 |PART NAME   |  MATERIAL |  DESCRIPTION  | QUANTITY |
@@ -14,7 +14,7 @@
 | PLAT FORM|WOOD|TO PLACE THE COMPONENTS||1|
 
 
-**Sub system 2**
+#Sub system 2
 ## 3d model
 
 ![](https://user-images.githubusercontent.com/46956066/57305507-d3dd2380-70fe-11e9-8233-78c516d1eaef.jpg)
