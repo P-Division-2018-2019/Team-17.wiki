@@ -9,17 +9,30 @@
 |ARDUINO BOARD |CONSISTS OF MICRO CONTROLLER AND DIGITAL AND ANALOG PINS|ARDUINO MEGA 2560|1|
 |STEPPER MOTOR|||1|
 |JUMPER WIRES|solid copper, tin plated wires|MALE TO FEMALE WIRES  AND MALE TO MALE WIRES||	
-|BREAD BOARD|Made of white plastic which id pluggable||1|
-|Nuts ,bolts and clamps	metal|TO JOIN THE COMPONENTS|||	
+|Nuts ,bolts and clamps	metal|METAL|TO JOIN THE COMPONENTS|||	
 | PLAT FORM|WOOD|TO PLACE THE COMPONENTS||1|
 
+## Circuit Diagram
 
-#Sub system 2
+
+
+# Sub system 2
 ## 3d model
-
 ![](https://user-images.githubusercontent.com/46956066/57305507-d3dd2380-70fe-11e9-8233-78c516d1eaef.jpg)
+
+## Bill of materials
+|PART NAME     |  MATERIAL |  DESCRIPTION | QUANTITY |
+|--------------|-----------|--------------|----------|
+|ROLLERS	||TO INSERT THE BAR INTO THE MACHINE|2|
+|STEPPER  MOTORS|||1|
+|ALUMINIUM TUBE ROD|ALUMINIUM|WIRE IS MADE TO PASS INSIDE IT|1|
+|ARDUINO BOARD|CONSISTS OF MICRO CONTROLLER AND DIGITAL AND ANALOG PINS	ARDUINO MEGA|2560|1|
+|JUMPER WIRES|solid copper, tin plated wires|MALE TO FEMALE WIRES  AND MALE TO MALE WIRES||	
+|NUTS AND BOLTS|METAL|TO CONNECT THE PARTS||	
+PLAT FORM|WOOD|IN ORDER TO PLACE THE COMPONENTS|1|
+
 
 
 **Fabricated system**
 
-![](![](https://user-images.githubusercontent.com/46956066/57306428-6fbb5f00-7100-11e9-920a-561049102d56.jpg))
+![](![](https://user-images.githubusercontent.com/46956066/57306428-6fbb5f00-7100-11e9-920a-561049102d56.jpg)
