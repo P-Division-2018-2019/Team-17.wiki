@@ -23,8 +23,7 @@ Task 2.2
 
 ## Conceptual Designs
 1)
-     ![](scan_filter_1556889890525 (1))
-
+     C:\Users\SATISH\Downloads
 
 
 
