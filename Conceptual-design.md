@@ -1,7 +1,7 @@
 Task 2.2
 ## List of inputs and outputs of the system
  
-|      inputs     | outputs    |
+|      Inputs     | Outputs    |
 |-----------------|------------|
 |electrical energy|mechanical energy|
 |coding|notification|
