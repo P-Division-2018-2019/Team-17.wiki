@@ -10,7 +10,7 @@
 
 |roll no|name of the student|group|
 |-------|-------------------|-----|
-|1652|jyothi|17|
+|1652|jyoti|17|
 |1605|pranathi|17|
 |1674|abhishek|17|
 |1663|nihal|17|
