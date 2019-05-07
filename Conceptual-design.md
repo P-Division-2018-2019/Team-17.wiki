@@ -26,6 +26,6 @@ Task 2.2
  ![](https://user-images.githubusercontent.com/46952615/57303736-92974480-70fb-11e9-8323-89996e902ec2.png)
 
 2.
-
+![](https://user-images.githubusercontent.com/46952615/57303898-ea35b000-70fb-11e9-8ddb-515a9349920c.png)
   
 
