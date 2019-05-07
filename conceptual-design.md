@@ -1,6 +1,5 @@
-problem definition: Design a safe automated or semi-automated bar bending machine which is cost effective, can bend the bar or wire in multiple shapes within 5 minutes and which can be portable. The diameter of the bar or wire to bent should be up to 6mm. The weight of the machine should be less than 20 Kg. The machine should be able to bend the bars in two different shapes (square=10 cm x 10 cm and rectangle 10 cm x 20 cm dimensions). The machine to be designed within three months and it should cost less than Rs.5000. The machine should take the wire and bent it into the required shapes as per the instructions given by the user. After the completion of bending the bars it should dispense the wires and store the wires and notify the use.
-
-## list of inputs and outputs of the system
+Task 2.2
+## List of inputs and outputs of the system
  
 |      inputs     | outputs    |
 |-----------------|------------|
@@ -9,3 +8,13 @@ problem definition: Design a safe automated or semi-automated bar bending machin
 |straighten wire|wire bent in particular shape|
 
 ## Black Box
+
+
+
+
+## Task 2.3  List of functions
+1.**Feeding**: Giving wire as input to machine
+
+2.**Bending**: Bending the wire in required shape
+
+3.**Notification**: To notify the user
