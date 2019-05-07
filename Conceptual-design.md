@@ -22,6 +22,6 @@ Task 2.2
 
 
 ## Conceptual Designs
-1) 
+1) ![](https://user-images.githubusercontent.com/46952615/57303736-92974480-70fb-11e9-8323-89996e902ec2.png)
   
 
