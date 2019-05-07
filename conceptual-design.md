@@ -18,3 +18,17 @@ Task 2.2
 2.**Bending**: Bending the wire in required shape
 
 3.**Notification**: To notify the user
+
+
+
+## Conceptual Designs
+1)
+     ![](scan_filter_1556889890525 (1))
+
+
+
+
+
+
+
+
