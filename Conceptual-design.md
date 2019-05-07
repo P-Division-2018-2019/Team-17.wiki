@@ -44,5 +44,3 @@ Task 2.2
 ## Justification 
 ![](https://user-images.githubusercontent.com/46956267/57312231-c62d9b00-710a-11e9-89d5-7cfaa07c5422.png)
 # design 2
-
-
