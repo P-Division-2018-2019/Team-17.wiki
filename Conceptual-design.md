@@ -30,5 +30,8 @@ Task 2.2
 
 3.
 ![](https://user-images.githubusercontent.com/46952615/57304417-eeae9880-70fc-11e9-8c2b-f2a8217e16a5.png)
+
+4.
+![](https://user-images.githubusercontent.com/46952615/57304793-9b891580-70fd-11e9-9956-70dfb84ec792.png)
   
 
