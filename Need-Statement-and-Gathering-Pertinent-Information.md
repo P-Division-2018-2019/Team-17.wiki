@@ -36,13 +36,13 @@ Design a mobile automated or semi-automated bar bending machine which has an acc
 3. Maximum Length of the bar- 50cm.
 4. Weight of the machine less than 20kg.
 5. Cost less than Rs.5000.
-6. Square shape bending (10cm*10cm). 
+6. Square shape bending . 
 7. Time requirement to bend bars at once – up to 1 min 
 8. Machine to be completed within 3 months.
 
 ## PROBLEM DEFINITION V 1.2
 Design a mobile automated or semi-automated bar bending machine which has an access to bend in a particular shape and which is strong enough to bend the wire and within the low price. 
-Design a portable automated or semi automated bar bending machine which weighs approximately 20 kilograms, which accepts bar of length up to 50cm and which has the ability to bend the bar of diameter(1mm-2mm ), so that it can bend the bar in a square (10cm*10cm)shape within 1 minute and machine  which costs less than Rs.5000.
+Design a portable automated or semi automated bar bending machine which weighs approximately 20 kilograms, which accepts bar of length up to 50cm and which has the ability to bend the bar of diameter(1mm-2mm ), so that it can bend the bar in a square shape within 1 minute and machine  which costs less than Rs.5000.
 FUNCTIONS:
 1. Feeding 
 2. Bending 
@@ -50,8 +50,8 @@ FUNCTIONS:
 
 ## PROBLEM DEFINITION V 1.3
 Design a mobile automated or semi-automated bar bending machine which has an access to bend in a particular shape and which is strong enough to bend the wire and within the low price. 
-Design a portable automated or semi automated bar bending machine which weighs approximately 20 kilograms, which accepts bar of length up to 50cm and which has the ability to bend the bar of diameter(1mm-2mm ), so that it can bend the bar in a square (10cm*10cm)shape within 1 minute and machine  which costs less than Rs.5000.
-Design a portable automated or semi automated bar bending machine which weighs approximately 20 kilograms, which feeds the bar of length up to 50cm and which has the ability to bend the bar of diameter(1mm-2mm ), so that it can bend the bar in a square (10cm*10cm)shape , notify after each bend and completes the bending process  within 1 minute and machine which costs less than Rs.5000.
+Design a portable automated or semi automated bar bending machine which weighs approximately 20 kilograms, which accepts bar of length up to 50cm and which has the ability to bend the bar of diameter(1mm-2mm ), so that it can bend the bar in a square shape within 1 minute and machine  which costs less than Rs.5000.
+Design a portable automated or semi automated bar bending machine which weighs approximately 20 kilograms, which feeds the bar of length up to 50cm and which has the ability to bend the bar of diameter(1mm-2mm ), so that it can bend the bar in a square shape , notify after each bend and completes the bending process  within 1 minute and machine which costs less than Rs.5000.
 
 
 
